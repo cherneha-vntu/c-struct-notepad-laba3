@@ -1,4 +1,4 @@
-# Laboratory Work 3
+# Lab Work 3: Complex Structures and Data Management in C
 
 This project is a laboratory/practical work for the "Computer Technologies and Programming" course. It contains a C program implementing an electronic notepad that stores an array of custom structures and provides sorting and searching functionalities.
 
