@@ -5,6 +5,7 @@ This project is a laboratory/practical work for the "Computer Technologies and P
 ## Programs Included
 
 ### 1. Electronic Notepad (`main.c`, `functions.c`, `functions.h`)
+
 This program allows users to enter data about people (name, telephone number, birth date) into an array of 8 `NOTE` structures. It supports sorting the records alphabetically by name and searching for people born in a specific month. The program provides an interactive command-line interface.
 
 ## How to Compile and Run
